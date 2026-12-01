@@ -348,37 +348,6 @@
       line-height: 1.6;
     }
 
-    /* ── PRIVACY BANNER ── */
-    .privacy-banner {
-      background: linear-gradient(135deg, var(--hero-start), var(--hero-end));
-      border: 1px solid rgba(94, 173, 247, 0.25);
-      border-radius: var(--radius-hero);
-      padding: 48px 40px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      flex-wrap: wrap;
-      max-width: 1100px;
-      margin: 0 auto 6rem;
-      padding-left: 40px;
-      padding-right: 40px;
-    }
-
-    .privacy-banner-text h2 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      letter-spacing: -0.4px;
-      margin-bottom: 0.5rem;
-    }
-
-    .privacy-banner-text p {
-      font-size: 0.95rem;
-      color: var(--text-sec);
-      max-width: 460px;
-      line-height: 1.6;
-    }
-
     /* ── FOOTER ── */
     footer {
       border-top: 1px solid var(--divider);
@@ -437,7 +406,6 @@
       .hero-image img { max-width: 220px; }
       .screenshots-grid { grid-template-columns: repeat(2, 1fr); }
       .screenshots-grid .screenshot-item:last-child { display: none; }
-      .privacy-banner { padding: 32px 24px; }
       footer { flex-direction: column; align-items: flex-start; }
     }
 
@@ -455,7 +423,6 @@
     <img src="assets/SimpleStat-AppIcon.png" alt="SimpleStat icon" />
     SimpleStat
   </a>
-  <a href="privacy.html" class="nav-link">Privacy Policy</a>
 </nav>
 
 <!-- HERO -->
@@ -577,28 +544,11 @@
   </div>
 </div>
 
-<hr class="section-divider" />
-
-<!-- PRIVACY BANNER -->
-<div style="padding: 6rem 5vw 0;">
-  <div class="privacy-banner">
-    <div class="privacy-banner-text">
-      <h2>🔒 Your privacy matters</h2>
-      <p>SimpleStat never collects, stores, or transmits your calendar data. Everything is processed entirely on your device. Read our full privacy policy to learn more.</p>
-    </div>
-    <a href="privacy.html" class="btn-secondary">Read Privacy Policy</a>
-  </div>
-</div>
-
 <!-- FOOTER -->
 <footer>
   <div class="footer-left">
     <img src="assets/SimpleStat-AppIcon.png" alt="SimpleStat" />
     <p>&copy; 2026 SimpleStat. All rights reserved.</p>
-  </div>
-  <div class="footer-links">
-    <a href="privacy.html">Privacy Policy</a>
-    <a href="mailto:chrism434@icloud.com">Contact</a>
   </div>
 </footer>
 
