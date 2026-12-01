@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SimpleStat</title>
+  <meta name="description" content="SimpleStat Privacy Policy — your data never leaves your device." />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:           #141416;
+      --card:         #1E1E20;
+      --fill:         #2A2A2E;
+      --accent:       #5EADF7;
+      --accent-dark:  #3D8BDB;
+      --text:         #F5F5F7;
+      --text-sec:     #A0A0A6;
+      --text-ter:     #636366;
+      --divider:      #3A3A3C;
+      --hero-start:   #1A2E44;
+      --hero-end:     #253D56;
+      --radius-card:  16px;
+      --radius-pill:  100px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5vw;
+      height: 64px;
+      background: rgba(20, 20, 22, 0.88);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.3px;
+    }
+
+    .nav-logo img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+    }
+
+    nav a.back-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: opacity 0.2s;
+    }
+
+    nav a.back-link:hover { opacity: 0.75; }
+
+    /* ── PAGE HERO ── */
+    .page-hero {
+      padding: 5rem 5vw 3rem;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .page-hero .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.8rem;
+    }
+
+    .page-hero h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -1px;
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .page-hero .updated {
+      font-size: 0.85rem;
+      color: var(--text-ter);
+    }
+
+    /* ── SUMMARY CARD ── */
+    .summary-card {
+      max-width: 780px;
+      margin: 0 auto 3rem;
+      padding: 0 5vw;
+    }
+
+    .summary-inner {
+      background: linear-gradient(135deg, var(--hero-start), var(--hero-end));
+      border: 1px solid rgba(94, 173, 247, 0.25);
+      border-radius: var(--radius-card);
+      padding: 28px 32px;
+    }
+
+    .summary-inner p {
+      font-size: 1rem;
+      color: var(--text-sec);
+      line-height: 1.7;
+    }
+
+    .summary-inner strong { color: var(--text); }
+
+    /* ── CONTENT ── */
+    .content {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0 5vw 6rem;
+    }
+
+    .policy-section { margin-bottom: 3rem; }
+
+    .policy-section h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      margin-bottom: 0.8rem;
+      color: var(--text);
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--divider);
+    }
+
+    .policy-section p {
+      font-size: 0.95rem;
+      color: var(--text-sec);
+      margin-bottom: 0.8rem;
+      line-height: 1.75;
+    }
+
+    .policy-section p:last-child { margin-bottom: 0; }
+
+    .policy-section ul {
+      list-style: none;
+      margin: 0.6rem 0 0.8rem 0;
+    }
+
+    .policy-section ul li {
+      font-size: 0.95rem;
+      color: var(--text-sec);
+      padding: 6px 0 6px 20px;
+      position: relative;
+      line-height: 1.65;
+    }
+
+    .policy-section ul li::before {
+      content: "→";
+      color: var(--accent);
+      position: absolute;
+      left: 0;
+      font-size: 0.85rem;
+    }
+
+    .policy-section a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .policy-section a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: var(--card);
+      border: 1px solid var(--divider);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 1rem 0;
+    }
+
+    .highlight-box p { margin-bottom: 0 !important; }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--divider);
+      padding: 40px 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-left img {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+    }
+
+    footer p {
+      font-size: 0.85rem;
+      color: var(--text-ter);
+    }
+
+    footer a {
+      color: var(--text-ter);
+      text-decoration: none;
+      font-size: 0.85rem;
+      transition: color 0.2s;
+    }
+
+    footer a:hover { color: var(--accent); }
+
+    .footer-links { display: flex; gap: 20px; }
+
+    @media (max-width: 640px) {
+      footer { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <img src="assets/AppIcon.png" alt="SimpleStat icon" />
+    SimpleStat
+  </a>
+  <a href="index.html" class="back-link">← Back to Home</a>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="eyebrow">Legal</div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: March 2026</p>
+</div>
+
+<!-- SUMMARY CARD -->
+<div class="summary-card">
+  <div class="summary-inner">
+    <p><strong>The short version:</strong> SimpleStat reads your calendar events on-device to calculate statistics. We collect <strong>no personal data</strong>, we operate <strong>no servers</strong>, and your information is <strong>never transmitted anywhere</strong>. Everything stays on your device.</p>
+  </div>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+  <div class="policy-section">
+    <h2>1. Overview</h2>
+    <p>SimpleStat ("we", "our", or "the app") is an iOS application developed and maintained by an independent developer. This Privacy Policy explains how SimpleStat handles information when you use the app.</p>
+    <p>We are committed to protecting your privacy. SimpleStat is designed from the ground up to process all data locally on your device.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>2. Information We Do Not Collect</h2>
+    <p>SimpleStat does not collect, transmit, store on remote servers, or share any of the following:</p>
+    <ul>
+      <li>Calendar event data, titles, descriptions, or timestamps</li>
+      <li>Personal identifiers such as your name, email address, or Apple ID</li>
+      <li>Location data</li>
+      <li>Device identifiers or advertising identifiers</li>
+      <li>Usage analytics or crash reports sent to us</li>
+      <li>Any other personal or sensitive information</li>
+    </ul>
+    <p>We do not operate any backend servers or databases that receive data from the app.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>3. Calendar Access</h2>
+    <p>SimpleStat requests read-only access to your device's calendar through Apple's EventKit framework. This permission is used solely to:</p>
+    <ul>
+      <li>Search your calendar events for titles matching keywords you define</li>
+      <li>Count how often matching events occur across time periods</li>
+      <li>Calculate streaks and goal progress</li>
+    </ul>
+    <div class="highlight-box">
+      <p>SimpleStat never reads the content, description, or attendees of your events — only event titles are matched against your keywords. This processing happens entirely on your device and the results are stored locally using Apple's SwiftData framework.</p>
+    </div>
+    <p>You can revoke calendar access at any time via <strong>Settings → Privacy &amp; Security → Calendars</strong> on your iPhone.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>4. Data Storage</h2>
+    <p>All data generated by SimpleStat — including your keyword filters, goal settings, and aggregated statistics — is stored locally on your device using Apple's SwiftData framework. This data may be included in your iCloud backup if you have iCloud Backup enabled, in which case it is subject to Apple's own privacy policy.</p>
+    <p>We have no access to any locally stored data.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>5. Third-Party Services</h2>
+    <p>SimpleStat uses no third-party SDKs, analytics services, advertising networks, or external APIs. The app has no internet connectivity and makes no network requests.</p>
+    <p>Distribution through the Apple App Store is subject to Apple's own terms and privacy practices, which are independent of this policy.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>6. Children's Privacy</h2>
+    <p>SimpleStat does not knowingly collect any information from anyone, including children under the age of 13. Because no data is collected at all, the app is safe for use by people of all ages.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>7. Changes to This Policy</h2>
+    <p>If we ever make material changes to this privacy policy, we will update the "Last updated" date at the top of this page. We encourage you to review this policy periodically. Continued use of the app after changes constitutes acceptance of the updated policy.</p>
+  </div>
+
+  <div class="policy-section">
+    <h2>8. Contact</h2>
+    <p>If you have any questions or concerns about this privacy policy, please contact us at:</p>
+    <div class="highlight-box">
+      <p>📧 <a href="mailto:chrism434@icloud.com">chrism434@icloud.com</a></p>
+    </div>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">
+    <img src="assets/AppIcon.png" alt="SimpleStat" />
+    <p>&copy; 2026 SimpleStat. All rights reserved.</p>
+  </div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="mailto:chrism434@icloud.com">Contact</a>
+  </div>
+</footer>
+
+</body>
+</html>
